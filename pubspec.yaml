@@ -1,0 +1,37 @@
+name: isar_tmp
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.38.1"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Riverpod
+  flutter_riverpod: ^3.0.3
+  riverpod_annotation: ^3.0.3
+
+  # Isar
+  isar_community: 3.3.0
+  isar_community_flutter_libs: 3.3.0
+
+  flutter_form_builder: ^10.3.0+2
+
+dev_dependencies:
+  isar_community_generator: 3.3.0
+
+  # Riverpod
+  riverpod_generator: ^3.0.3
+  riverpod_lint: ^3.0.3
+
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
